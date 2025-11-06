@@ -8,7 +8,9 @@ This guide explains how to create a shared restaurant-ranking session as the **H
 
 1. **Start from the Homepage**
    - Click the green **Create Session** button on the left side of the screen under the *“Host a Session”* tile.
-<img width="1512" height="825" alt="Group 1" src="https://github.com/user-attachments/assets/493a19ce-5d04-4029-9e97-a48b39ebb169" />
+
+<img width="1018" height="556" alt="Group 1 (1)" src="https://github.com/user-attachments/assets/cd7673b0-28b8-446b-a42b-094528084a7a" />
+
 
 
 2. **Choose a Search Location**
