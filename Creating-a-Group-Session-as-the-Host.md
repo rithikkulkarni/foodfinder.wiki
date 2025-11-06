@@ -41,10 +41,12 @@ This guide explains how to create a shared restaurant-ranking session as the **H
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
    - The blue map outline updates automatically.
+<img width="476" height="385" alt="Group 7" src="https://github.com/user-attachments/assets/bd5e510d-7989-4aa6-988a-07e2e665ca52" />
 
 6. **Set a Session Expiration**
    - Type a number or use the arrows to choose how many hours the session should remain active.
    - This determines how long others can join and participate.
+<img width="483" height="385" alt="Group 8" src="https://github.com/user-attachments/assets/b21bff3b-853e-4a4c-a772-7d60be226b82" />
 
 7. **View Matching Restaurants**
    - Click the blue **Find Restaurants** button.
