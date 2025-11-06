@@ -25,7 +25,7 @@ Once you have joined a group session as either a Host or a Guest, you will be ab
 
    - 🏁 Select **“Done Voting”**  
      → If you feel you have compared enough restaurants and want to view results
-<img width="774" height="465" alt="image" src="https://github.com/user-attachments/assets/d8dfebfe-9868-428e-8c0c-020855f8877b" />
+<img width="461" height="278" alt="image" src="https://github.com/user-attachments/assets/67f1b04c-ecc6-49cb-9973-bafff6f43221" />
 
 > 📌 You can continue voting as long as you want — the more votes cast, the better the rankings!
 
