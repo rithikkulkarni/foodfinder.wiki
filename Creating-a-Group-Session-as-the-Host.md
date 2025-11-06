@@ -14,8 +14,7 @@ This guide explains how to create a shared restaurant-ranking session as the **H
 
 
 2. **Choose a Search Location**
-<img width="1898" height="870" alt="Screenshot 2025-11-05 235736" src="https://github.com/user-attachments/assets/8f679fdc-fe2a-406d-8c63-547420383681" />
-
+<img width="1898" height="870" alt="Screenshot 2025-11-05 235736" src="https://github.com/user-attachments/assets/21ac3dc8-433f-4263-95d7-ce58be104950" />
 
    - Use the interactive map to select the area where restaurants will be searched.
    - You can:
