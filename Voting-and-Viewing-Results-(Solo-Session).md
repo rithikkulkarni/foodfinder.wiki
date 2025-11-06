@@ -39,6 +39,7 @@ After completing your votes (or selecting **I Have Found My Place**):
 2. The page will show:
    - **Top Voted Restaurant**  
      → The restaurant you preferred over all other options
+<img width="987" height="557" alt="image" src="https://github.com/user-attachments/assets/c0133d3e-ca4a-4c22-b8ff-fd8c3123bca9" />
 
 ---
 
