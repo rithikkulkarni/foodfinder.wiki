@@ -26,7 +26,7 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
 3. **Enable Solo Mode**
    - In the *“Search Settings”* tile on the right, click the **Solo** button.
    - Once selected, it will turn **green**.
-<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/f4a97394-2c7e-4269-92ac-27c693398489" />
+<img width="483" height="771" alt="image" src="https://github.com/user-attachments/assets/f4a97394-2c7e-4269-92ac-27c693398489" />
 
 4. **Select a Price Range**
    - Use the **Price** dropdown to choose:
@@ -35,7 +35,7 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
      - Expensive
      - Very Expensive
      - **All** (if no price filtering is desired)
-<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/a5d3de31-d13c-42fd-a3a2-9a290d9c8229" />
+<img width="483" height="771" alt="image" src="https://github.com/user-attachments/assets/a5d3de31-d13c-42fd-a3a2-9a290d9c8229" />
 
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
@@ -47,8 +47,8 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
    - You will now see the list of restaurants that match your:
      - Price selection
      - Radius/location
-<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/12c60081-80a8-427f-93fc-7247fa741434" />
+<img width="483" height="387" alt="image" src="https://github.com/user-attachments/assets/12c60081-80a8-427f-93fc-7247fa741434" />
 
 8. **Start Swiping**
    - Click the green **Start Swiping** button that appears below **Find Restaurants**.
-<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/6ee9fad3-78ad-4a83-97df-8306dc9eba33" />
+<img width="483" height="771" alt="image" src="https://github.com/user-attachments/assets/6ee9fad3-78ad-4a83-97df-8306dc9eba33" />
