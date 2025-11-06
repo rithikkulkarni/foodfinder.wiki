@@ -64,7 +64,7 @@ This guide explains how to create a shared restaurant-ranking session as the **H
      - A **4-letter Session Code** (uppercase) for others to join
      - The exact **expiration time**
      - A **countdown timer** until expiration
-<img width="1512" height="652" alt="Screenshot 2025-11-06 at 2 44 08 PM" src="https://github.com/user-attachments/assets/f09ee9f9-297c-44dc-9f7a-7cb33bc08537" />
+<img width="902" height="651" alt="image" src="https://github.com/user-attachments/assets/0c9e0307-7c26-4dcb-bffc-2381fe6b27da" />
 
 ---
 
