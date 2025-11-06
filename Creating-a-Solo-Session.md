@@ -35,7 +35,7 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
      - Expensive
      - Very Expensive
      - **All** (if no price filtering is desired)
-<img width="772" height="631" alt="image" src="https://github.com/user-attachments/assets/8affbf03-b81d-4a53-a64a-2883150f8d85" />
+<img width="372" height="268" alt="image" src="https://github.com/user-attachments/assets/a5d3de31-d13c-42fd-a3a2-9a290d9c8229" />
 
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
