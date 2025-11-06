@@ -12,7 +12,7 @@ Once you have joined a group session as either a Host or a Guest, you will be ab
      - Price level
      - Rating
      - A link to open the restaurant on Google Maps
-<img width="1919" height="869" alt="Screenshot 2025-11-05 234627" src="https://github.com/user-attachments/assets/7d324dd5-8899-48a5-91da-86f7a9dad797" />
+<img width="920" height="559" alt="image" src="https://github.com/user-attachments/assets/4af06d80-66a8-4bf0-9238-c013aa9ab5eb" />
 
 2. **Select One of Three Actions**
    - ✅ Choose your favorite of the two restaurants  
