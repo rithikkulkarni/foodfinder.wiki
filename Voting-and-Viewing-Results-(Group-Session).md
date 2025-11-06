@@ -17,10 +17,15 @@ Once you have joined a group session as either a Host or a Guest, you will be ab
 2. **Select One of Three Actions**
    - ✅ Choose your favorite of the two restaurants  
      → Helps generate ranked results for the group  
+<img width="810" height="365" alt="image" src="https://github.com/user-attachments/assets/f72b01d3-5226-4e7d-ac22-0dd0a80bba6c" />
+
    - 🤷 Select **“Too Tough / Skip”**  
      → If you cannot decide between the two options  
+<img width="849" height="535" alt="image" src="https://github.com/user-attachments/assets/17548977-ddab-4169-b1c2-d745b59c47c1" />
+
    - 🏁 Select **“Done Voting”**  
      → If you feel you have compared enough restaurants and want to view results
+<img width="822" height="493" alt="image" src="https://github.com/user-attachments/assets/77a2c532-4dcc-41a7-9072-1872bed67de9" />
 
 > 📌 You can continue voting as long as you want — the more votes cast, the better the rankings!
 
@@ -36,6 +41,7 @@ Once you have finished voting (or select **Done Voting**):
      → The top **three** restaurants that received the most votes from all users
    - **Last Man Standing**  
      → The restaurant each user selected as their final preferred choice
+<img width="1085" height="597" alt="image" src="https://github.com/user-attachments/assets/363d97c9-335e-4629-8749-11a4f637fdba" />
 
 3. 🔄 You may **refresh the page** at any time to update the results  
    - This is useful if other members are still voting
