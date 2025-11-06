@@ -1,11 +1,64 @@
-On the homepage, click the green “Create Session” button on the left side of the screen, under the “Host a Session” tile
-To set a search radius for restaurants, use the map to center in on a specific location. You can drag the map to move around and zoom in or out with the scroll wheel or by clicking the “+” or “-” buttons in the top left corner of the map. The map will display a blue outline to show the current search radius.
-To create a group session, click the “Group” button that is in the “Search Settings” tile on the right side of the screen. The “Group” button should be purple once it has been selected.
-Select a price range for the restaurants by clicking the dropdown under “Price” and selecting one of the price ranges (Inexpensive, Moderate, Expensive, Very Expensive). You can select “All” if you do not want to filter results by price.
-To resize the search radius, move the slider under “Radius” to the desired distance in miles. The blue outline on the map will update to show you the current search radius.
-Set a session expiration (how many hours can others join and rank restaurants) by either typing in a number or using the up and down arrows located to the right of the input box.
-Click the blue “Find Restaurants” button, located under the “Session Expiration” dropdown menu, to see the full list of restaurants that are within your search criteria (price range and distance). This will be the list of restaurants you will be able to rank.
-After you have selected “Find Restaurants”, you will be able to press the purple “Create Session” button located directly under it.
-You will be redirected to a page with the Session Code displayed in the center of the screen. The Session Code is a combination of 4 uppercase letters that others can use to join the shared session and vote on restaurants. 
-The page will also display the exact time when the session code will expire, and a countdown timer that indicates when the session will expire.
-You have now created a group session!
+# ✅ How to Create a Group Session (Host Guide)
+
+This guide explains how to create a shared restaurant-ranking session as the **Host** in the Food Finder application.
+
+---
+
+## 📌 Step-by-Step Instructions
+
+1. **Start from the Homepage**
+   - Click the green **Create Session** button on the left side of the screen under the *“Host a Session”* tile.
+
+2. **Choose a Search Location**
+   - Use the interactive map to select the area where restaurants will be searched.
+   - You can:
+     - Drag to move the map
+     - Zoom in/out using your scroll wheel or the **+ / −** buttons in the top-left corner
+   - A **blue outline** will appear, showing your current search radius.
+
+3. **Enable Group Mode**
+   - In the *“Search Settings”* tile on the right, click the **Group** button.
+   - Once selected, it will turn **purple**.
+
+4. **Select a Price Range**
+   - Use the **Price** dropdown to choose:
+     - Inexpensive
+     - Moderate
+     - Expensive
+     - Very Expensive
+     - **All** (if no price filtering is desired)
+
+5. **Adjust the Search Radius**
+   - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
+   - The blue map outline updates automatically.
+
+6. **Set a Session Expiration**
+   - Type a number or use the arrows to choose how many hours the session should remain active.
+   - This determines how long others can join and participate.
+
+7. **View Matching Restaurants**
+   - Click the blue **Find Restaurants** button.
+   - You will now see the list of restaurants that match your:
+     - Price selection
+     - Radius/location
+
+8. **Create the Session**
+   - Click the purple **Create Session** button that appears below **Find Restaurants**.
+
+9. **Share the Session Code**
+   - After creation, you will be redirected to a page showing:
+     - A **4-letter Session Code** (uppercase) for others to join
+     - The exact **expiration time**
+     - A **countdown timer** until expiration
+
+---
+
+## ✅ That’s It!
+
+You have successfully created a group session! 🎉  
+Your guests can now join using the session code and begin ranking restaurants together.
+
+---
+
+
+
