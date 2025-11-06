@@ -17,7 +17,7 @@ In Solo Mode, you can browse restaurants and select your personal favorite by ch
 2. **Select One of Three Actions**
    - ✅ Choose your favorite of the two restaurants  
      → Keeps narrowing down your top pick  
-<img width="751" height="357" alt="image" src="https://github.com/user-attachments/assets/32025792-7c5f-4f26-b4b7-ce0643d504ef" />
+<img width="751" height="357" alt="image" src="https://github.com/user-attachments/assets/8b023b16-04f5-4f50-9292-5223b64788f6" />
 
    - 🤷 Select **“Too Tough / Skip”**  
      → If you cannot decide between the two options  
