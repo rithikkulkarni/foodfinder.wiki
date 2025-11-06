@@ -47,8 +47,8 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
    - You will now see the list of restaurants that match your:
      - Price selection
      - Radius/location
-<img width="411" height="771" alt="image" src="https://github.com/user-attachments/assets/12c60081-80a8-427f-93fc-7247fa741434" />
+<img width="381" height="523" alt="image" src="https://github.com/user-attachments/assets/8afaf835-ea5d-4480-ad32-2e2305d2d93a" />
 
 8. **Start Swiping**
    - Click the green **Start Swiping** button that appears below **Find Restaurants**.
-<img width="483" height="771" alt="image" src="https://github.com/user-attachments/assets/6ee9fad3-78ad-4a83-97df-8306dc9eba33" />
+<img width="381" height="523" alt="image" src="https://github.com/user-attachments/assets/10900179-e80b-4da8-ad4b-3b18133e1cda" />
