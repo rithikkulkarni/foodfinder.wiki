@@ -51,4 +51,4 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
 
 8. **Start Swiping**
    - Click the green **Start Swiping** button that appears below **Find Restaurants**.
-<img width="366" height="504" alt="image" src="https://github.com/user-attachments/assets/896f88ac-3610-403b-af1c-3fbcb6e29b44" />
+<img width="249" height="374" alt="image" src="https://github.com/user-attachments/assets/5d970764-71ff-47a0-8b51-459e15ec73e0" />
