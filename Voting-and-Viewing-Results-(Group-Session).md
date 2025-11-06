@@ -1,14 +1,49 @@
-Voting (Group)
+# ✅ Voting & Viewing Results in a Group Session
 
-You will be presented with two restaurants at a time, and will be asked to select your favorite of the two.
-Each restaurant “card” has basic information such as the price, its rating, and a link to it on Google Maps
-You have 3 options each time you are presented with two restaurants
-Select your favorite of the two restaurants
-Select “Too Tough / Skip” if you are unable to choose between the restaurants
-Select “Done Voting” if you feel you have chosen between enough restaurants and would like to see the results 
+Once you have joined a group session as either a Host or a Guest, you will be able to rank restaurants by selecting your preferred options and later view the collective voting results.
 
-Viewing Results
-After you have completed choosing between the restaurants (or have selected “Done Voting”), you will be taken to a separate results page
-The results page will list out the group’s “Top Voted Restaurants”, which are the three restaurants that have received the highest number of votes from users in the session
-The results page will also show a list titled “Last Man Standing”; this is the list of restaurants that were the last selected option by each user in the session
-You can refresh the page at any time to see the updated results after other users in the sessions have finished voting
+---
+
+## 🗳 Voting on Restaurants
+
+1. **Choose Between Two Restaurants**
+   - You will be shown two restaurant cards at a time.
+   - Each card includes:
+     - Price level
+     - Rating
+     - A link to open the restaurant on Google Maps
+
+2. **Select One of Three Actions**
+   - ✅ Choose your favorite of the two restaurants  
+     → Helps generate ranked results for the group  
+   - 🤷 Select **“Too Tough / Skip”**  
+     → If you cannot decide between the two options  
+   - 🏁 Select **“Done Voting”**  
+     → If you feel you have compared enough restaurants and want to view results
+
+> 📌 You can continue voting as long as you want — the more votes cast, the better the rankings!
+
+---
+
+## 📊 Viewing Results
+
+Once you have finished voting (or select **Done Voting**):
+
+1. ✅ You will be taken to the **Results Page**.
+2. On this page, you will see:
+   - **Top Voted Restaurants**  
+     → The top **three** restaurants that received the most votes from all users
+   - **Last Man Standing**  
+     → The restaurant each user selected as their final preferred choice
+
+3. 🔄 You may **refresh the page** at any time to update the results  
+   - This is useful if other members are still voting
+
+---
+
+## 🎉 That’s It!
+
+You have successfully helped choose the best restaurants for your group!
+
+---
+
