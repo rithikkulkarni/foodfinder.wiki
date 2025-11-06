@@ -35,20 +35,20 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
      - Expensive
      - Very Expensive
      - **All** (if no price filtering is desired)
-<img width="372" height="268" alt="image" src="https://github.com/user-attachments/assets/a5d3de31-d13c-42fd-a3a2-9a290d9c8229" />
+<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/a5d3de31-d13c-42fd-a3a2-9a290d9c8229" />
 
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
    - The blue map outline updates automatically.
-<img width="476" height="385" alt="Group 7" src="https://github.com/user-attachments/assets/bd5e510d-7989-4aa6-988a-07e2e665ca52" />
+<img width="411" height="387" alt="Group 7" src="https://github.com/user-attachments/assets/bd5e510d-7989-4aa6-988a-07e2e665ca52" />
 
 6. **View Matching Restaurants**
    - Click the blue **Find Restaurants** button.
    - You will now see the list of restaurants that match your:
      - Price selection
      - Radius/location
-<img width="349" height="489" alt="image" src="https://github.com/user-attachments/assets/12c60081-80a8-427f-93fc-7247fa741434" />
+<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/12c60081-80a8-427f-93fc-7247fa741434" />
 
 8. **Start Swiping**
    - Click the green **Start Swiping** button that appears below **Find Restaurants**.
-<img width="247" height="371" alt="image" src="https://github.com/user-attachments/assets/6ee9fad3-78ad-4a83-97df-8306dc9eba33" />
+<img width="411" height="387" alt="image" src="https://github.com/user-attachments/assets/6ee9fad3-78ad-4a83-97df-8306dc9eba33" />
