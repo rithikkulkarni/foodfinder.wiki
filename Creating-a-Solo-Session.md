@@ -40,7 +40,7 @@ This guide explains how to create a solo restaurant-ranking session as the **Hos
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
    - The blue map outline updates automatically.
-<img width="411" height="387" alt="Group 7" src="https://github.com/user-attachments/assets/bd5e510d-7989-4aa6-988a-07e2e665ca52" />
+<img width="434" height="406" alt="image" src="https://github.com/user-attachments/assets/b242056b-e019-4e28-9aa3-de244872afb8" />
 
 6. **View Matching Restaurants**
    - Click the blue **Find Restaurants** button.
