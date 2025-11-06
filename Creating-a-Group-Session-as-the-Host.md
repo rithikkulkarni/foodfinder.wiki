@@ -14,15 +14,20 @@ This guide explains how to create a shared restaurant-ranking session as the **H
 
 
 2. **Choose a Search Location**
+<img width="1512" height="826" alt="Screenshot 2025-11-06 at 11 44 59 AM 1" src="https://github.com/user-attachments/assets/dee1d0d1-dc0c-4f55-a294-fc49aaa5a61e" />
+
+
    - Use the interactive map to select the area where restaurants will be searched.
    - You can:
      - Drag to move the map
      - Zoom in/out using your scroll wheel or the **+ / −** buttons in the top-left corner
    - A **blue outline** will appear, showing your current search radius.
+<img width="690" height="356" alt="Group 2" src="https://github.com/user-attachments/assets/a5af0572-0bc6-4eb3-a7b4-4964054994bd" />
 
 3. **Enable Group Mode**
    - In the *“Search Settings”* tile on the right, click the **Group** button.
    - Once selected, it will turn **purple**.
+<img width="456" height="385" alt="Group 3" src="https://github.com/user-attachments/assets/02bb0013-c7c0-410f-9022-b8f4a594896e" />
 
 4. **Select a Price Range**
    - Use the **Price** dropdown to choose:
@@ -31,6 +36,7 @@ This guide explains how to create a shared restaurant-ranking session as the **H
      - Expensive
      - Very Expensive
      - **All** (if no price filtering is desired)
+<img width="455" height="381" alt="Group 4" src="https://github.com/user-attachments/assets/2bf75a73-0659-4289-b176-959ed06e2709" />
 
 5. **Adjust the Search Radius**
    - Move the **Radius** slider to set how far from the map center restaurants can be searched (in miles).
