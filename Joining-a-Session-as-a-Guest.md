@@ -23,7 +23,8 @@ This guide explains how to join an existing restaurant-ranking session created b
 ## 🎉 You’re In!
 
 Once joined, you can begin ranking restaurants as part of the group session!
-<img width="1512" height="815" alt="Group 12" src="https://github.com/user-attachments/assets/164c7c3a-3d0b-498e-964e-b95d2c01fd95" />
+<img width="1512" height="817" alt="Screenshot 2025-11-06 at 5 40 23 PM" src="https://github.com/user-attachments/assets/39f5bd50-a3f8-47b9-805e-fcfead90ca96" />
+
 
 ---
 
